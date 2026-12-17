@@ -1,5 +1,7 @@
 # TruckSim 案例图鉴
 
+**[在线打开 TruckSim 案例图鉴](https://takestars.github.io/trucksim-atlas/)**
+
 面向车辆动力学学习者的中文工况索引。可以先看图选择试验，再用英文原名回到 TruckSim 的 Run Control → Datasets 查找对应案例。
 
 ## 快速体验
